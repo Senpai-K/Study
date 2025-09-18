@@ -1,0 +1,11 @@
+#!/bin/bash
+
+directory="/run"
+echo "Список всех исполняемых файлов в директории '$directory':"
+for val in "$directory"/*
+do
+if [ -x "$val" ]
+then
+echo "$val"
+fi
+done

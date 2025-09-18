@@ -1,0 +1,5 @@
+#!/bin/bash
+
+directory="$1"
+echo "Содержимое каталога '$directory':"
+ls -l "$directory"

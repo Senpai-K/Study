@@ -1,0 +1,33 @@
+Дата и время: Mon Mar 10 21:37:07 MSK 2025
+
+Зарегистрированные пользователи
+root
+daemon
+bin
+sys
+sync
+games
+man
+lp
+mail
+news
+uucp
+proxy
+www-data
+backup
+list
+irc
+_apt
+nobody
+systemd-network
+systemd-timesync
+dhcpcd
+messagebus
+syslog
+systemd-resolve
+uuidd
+landscape
+polkitd
+mattew
+
+Время работы системы:  21:37:07 up 30 min,  0 user,  load average: 0.00, 0.00, 0.00

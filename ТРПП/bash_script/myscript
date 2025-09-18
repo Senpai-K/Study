@@ -1,0 +1,11 @@
+#!/bin/bash
+{
+	echo "Дата и время: $(date)"
+	echo
+	echo "Зарегистрированные пользователи"
+	cut -d: -f1 /etc/passwd
+	echo
+	echo "Время работы системы: $(uptime)"
+} > system_info.txt
+
+echo "Данные записаны на файл system_info.txt"
